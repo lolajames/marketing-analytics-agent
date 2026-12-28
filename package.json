@@ -1,19 +1,16 @@
 {
-  "name": "google-news-cli",
+  "name": "marketing-analytics-agent",
   "version": "1.0.0",
-  "description": "A zero-dependency Node.js CLI tool to fetch the latest news from Google News",
-  "main": "index.js",
-  "bin": {
-    "google-news": "./index.js"
-  },
+  "description": "Marketing campaign analysis agent using Gemini function calling",
+  "main": "src/agent.js",
   "scripts": {
     "start": "node src/agent.js"
   },
   "keywords": [
-    "cli",
-    "google",
-    "news",
-    "rss"
+    "marketing",
+    "analytics",
+    "agent",
+    "gemini"
   ],
   "author": "",
   "license": "ISC",
